@@ -1,0 +1,74 @@
+/* Page setup */
+body {
+    background-color: cyan;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.parentform {
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.inputs {
+    flex: 1 1 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.textinput {
+    width: 100%;
+    height: 35px;
+    margin-top: 8px;
+    padding: 5px;
+}
+
+label {
+    font-size: 18px;
+}
+
+.radio {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button {
+    font-size: 16px;
+    padding: 10px 25px;
+    background-color: chartreuse;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .inputs {
+        flex: 1 1 100%;
+    }
+}
